@@ -7,39 +7,39 @@
 class Codemark < Formula
   desc "A structural bookmarking system for code using tree-sitter queries"
   homepage "https://github.com/DanielCardonaRojas/codemark"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "1928dfd89e6ede39c54f4768076e4acf266ff6425065dad55ebe64f2288c003c"
+      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "95c9d7a9553406ac666a97d02151543265d9427cbf5f3a76fc6fdf2439378abf"
 
       resource "codemark-tui" do
-        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-tui-aarch64-apple-darwin.tar.xz"
-        sha256 "e91b9aab66b50621a2316f72cf2fb3362a3a7d5ce32cfe64d0c17025b9f00a9c"
+        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-tui-aarch64-apple-darwin.tar.xz"
+        sha256 "cc2135d2292c9817d4d8a0ad78603db69f6c186e3c7db1c52f524126cd6a6b06"
       end
     end
 
     on_intel do
-      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "2132d15155a8bc6b797bb69952228009e2eb21622c6bd7580edba644c87afcde"
+      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "e83fedb181066553b09d9586a11becaa3b0127bb015bf99a947ba131a4ad75ee"
 
       resource "codemark-tui" do
-        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-tui-x86_64-apple-darwin.tar.xz"
-        sha256 "a2bc95e04a47594f79ab0b22e0de96bff0154f3082a81977a4558d762af8b0cd"
+        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-tui-x86_64-apple-darwin.tar.xz"
+        sha256 "6e62482459ce1abe35edd1cf59c786175683047bf1d3b346c77bfa35cd4f770e"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5ded5196fc4fc612b2d48bcc8448c8d1e85086c08312de6307105566ff435ba0"
+      url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8c6901f031a320354c44c9c9971ee345d208909c285dc3ba07d65bf9c5dddae0"
 
       resource "codemark-tui" do
-        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.1/codemark-tui-x86_64-unknown-linux-gnu.tar.xz"
-        sha256 "57b3c778ea803db923f44ff1bc623c8697cbf643424b14ca334fd1aad3df92c7"
+        url "https://github.com/DanielCardonaRojas/codemark/releases/download/0.9.2/codemark-tui-x86_64-unknown-linux-gnu.tar.xz"
+        sha256 "bd12295e6b1486f45d1535cc556df0e9f17e067ed134402559a975bbe13e8a3c"
       end
     end
   end
